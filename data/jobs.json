@@ -1,15 +1,15 @@
 {
   "jobs": [
     {
-      "id": "762a98ce8d",
-      "title": "Inside Sales Executive",
-      "company": "Inside Sales ExecutivePlanetSparkActively hiring",
+      "id": "c06d547a4a",
+      "title": "Youth Ambassador",
+      "company": "Youth AmbassadorWWF-IndiaActively hiring",
       "location": "Guwahati, Assam",
       "source": "Internshala",
-      "url": "https://internshala.com/job/detail/fresher-inside-sales-executive-job-in-multiple-locations-at-planetspark1795680003",
+      "url": "https://internshala.com/job/detail/fresher-youth-ambassador-job-in-guwahati-at-wwf-india1795686523",
       "description": "",
-      "posted": "2026-11-30T04:50:37.314731+00:00",
-      "scraped_at": "2026-11-30T04:50:37.314733+00:00",
+      "posted": "2026-11-30T17:38:00.007560+00:00",
+      "scraped_at": "2026-11-30T17:38:00.007562+00:00",
       "tags": [
         "Internship"
       ]
@@ -22,36 +22,8 @@
       "source": "Internshala",
       "url": "https://internshala.com/job/detail/fresher-field-sales-associate-job-in-multiple-locations-at-strpled-community-plus-private-limited1795179170",
       "description": "",
-      "posted": "2026-11-30T04:50:37.314017+00:00",
-      "scraped_at": "2026-11-30T04:50:37.314019+00:00",
-      "tags": [
-        "Internship"
-      ]
-    },
-    {
-      "id": "626e4b340b",
-      "title": "Senior Travel & Tourism Associate",
-      "company": "Senior Travel & Tourism AssociateOffbeatTreks",
-      "location": "Guwahati, Assam",
-      "source": "Internshala",
-      "url": "https://internshala.com/job/detail/senior-travel-tourism-associate-job-in-guwahati-at-offbeattreks1794413550",
-      "description": "",
-      "posted": "2026-11-30T04:50:37.313216+00:00",
-      "scraped_at": "2026-11-30T04:50:37.313217+00:00",
-      "tags": [
-        "Internship"
-      ]
-    },
-    {
-      "id": "15460eab2f",
-      "title": "Fundraising Specialist",
-      "company": "Fundraising SpecialistWWF-IndiaActively hiring",
-      "location": "Guwahati, Assam",
-      "source": "Internshala",
-      "url": "https://internshala.com/job/detail/fresher-fundraising-specialist-job-in-guwahati-at-wwf-india1794208986",
-      "description": "",
-      "posted": "2026-11-30T04:50:37.312435+00:00",
-      "scraped_at": "2026-11-30T04:50:37.312437+00:00",
+      "posted": "2026-11-30T17:38:00.006904+00:00",
+      "scraped_at": "2026-11-30T17:38:00.006905+00:00",
       "tags": [
         "Internship"
       ]
@@ -64,8 +36,22 @@
       "source": "Internshala",
       "url": "https://internshala.com/job/detail/fresher-client-acquisition-manager-job-in-guwahati-at-verd-media1794290284",
       "description": "",
-      "posted": "2026-11-30T04:50:37.311708+00:00",
-      "scraped_at": "2026-11-30T04:50:37.311710+00:00",
+      "posted": "2026-11-30T17:38:00.006231+00:00",
+      "scraped_at": "2026-11-30T17:38:00.006233+00:00",
+      "tags": [
+        "Internship"
+      ]
+    },
+    {
+      "id": "626e4b340b",
+      "title": "Senior Travel & Tourism Associate",
+      "company": "Senior Travel & Tourism AssociateOffbeatTreks",
+      "location": "Guwahati, Assam",
+      "source": "Internshala",
+      "url": "https://internshala.com/job/detail/senior-travel-tourism-associate-job-in-guwahati-at-offbeattreks1794413550",
+      "description": "",
+      "posted": "2026-11-30T17:38:00.005443+00:00",
+      "scraped_at": "2026-11-30T17:38:00.005445+00:00",
       "tags": [
         "Internship"
       ]
@@ -78,8 +64,8 @@
       "source": "Internshala",
       "url": "https://internshala.com/job/detail/fresher-marketing-executive-job-in-guwahati-at-echo-booom1794294562",
       "description": "",
-      "posted": "2026-11-30T04:50:37.311008+00:00",
-      "scraped_at": "2026-11-30T04:50:37.311010+00:00",
+      "posted": "2026-11-30T17:38:00.004774+00:00",
+      "scraped_at": "2026-11-30T17:38:00.004776+00:00",
       "tags": [
         "Internship"
       ]
@@ -92,8 +78,22 @@
       "source": "Internshala",
       "url": "https://internshala.com/job/detail/content-e-commerce-management-manager-job-in-guwahati-at-batlee-housing-solution1794803338",
       "description": "",
-      "posted": "2026-11-30T04:50:37.310154+00:00",
-      "scraped_at": "2026-11-30T04:50:37.310167+00:00",
+      "posted": "2026-11-30T17:38:00.004018+00:00",
+      "scraped_at": "2026-11-30T17:38:00.004021+00:00",
+      "tags": [
+        "Internship"
+      ]
+    },
+    {
+      "id": "15460eab2f",
+      "title": "Fundraising Specialist",
+      "company": "Fundraising SpecialistWWF-IndiaActively hiring",
+      "location": "Guwahati, Assam",
+      "source": "Internshala",
+      "url": "https://internshala.com/job/detail/fresher-fundraising-specialist-job-in-guwahati-at-wwf-india1794208986",
+      "description": "",
+      "posted": "2026-11-30T17:38:00.003235+00:00",
+      "scraped_at": "2026-11-30T17:38:00.003251+00:00",
       "tags": [
         "Internship"
       ]
@@ -106,8 +106,8 @@
       "source": "Shine",
       "url": "https://www.shine.com/jobs/customer-success-manager-guwahati-india/leading/19924980?jobtype=cr&position_in_results=17",
       "description": "",
-      "posted": "2026-11-30T04:50:36.656402+00:00",
-      "scraped_at": "2026-11-30T04:50:36.656404+00:00",
+      "posted": "2026-11-30T17:37:58.459817+00:00",
+      "scraped_at": "2026-11-30T17:37:58.459818+00:00",
       "tags": []
     },
     {
@@ -118,8 +118,8 @@
       "source": "Shine",
       "url": "https://www.shine.com/jobs/proprietary-trader-guwahati-india/tradingalgo_in/19921194?jobtype=cr&position_in_results=16",
       "description": "",
-      "posted": "2026-11-30T04:50:36.656323+00:00",
-      "scraped_at": "2026-11-30T04:50:36.656324+00:00",
+      "posted": "2026-11-30T17:37:58.459737+00:00",
+      "scraped_at": "2026-11-30T17:37:58.459738+00:00",
       "tags": []
     },
     {
@@ -130,8 +130,8 @@
       "source": "Shine",
       "url": "https://www.shine.com/jobs/acquisition-manager-credit-card-guwahati/indusind-bank/19794240?jobtype=cr&position_in_results=15",
       "description": "",
-      "posted": "2026-11-30T04:50:36.656245+00:00",
-      "scraped_at": "2026-11-30T04:50:36.656246+00:00",
+      "posted": "2026-11-30T17:37:58.459657+00:00",
+      "scraped_at": "2026-11-30T17:37:58.459658+00:00",
       "tags": []
     },
     {
@@ -142,8 +142,8 @@
       "source": "Shine",
       "url": "https://www.shine.com/jobs/territory-sales-manager-professional-lightning-guwahati/step-up-placements/20148539?jobtype=cr&position_in_results=14",
       "description": "",
-      "posted": "2026-11-30T04:50:36.656144+00:00",
-      "scraped_at": "2026-11-30T04:50:36.656145+00:00",
+      "posted": "2026-11-30T17:37:58.459563+00:00",
+      "scraped_at": "2026-11-30T17:37:58.459564+00:00",
       "tags": [
         "Sales"
       ]
@@ -156,8 +156,8 @@
       "source": "Shine",
       "url": "https://www.shine.com/jobs/ca-cs-accountant/indian-institute-of-technology-guwahati-iit-guwahati/20025220?jobtype=cr&position_in_results=13",
       "description": "",
-      "posted": "2026-11-30T04:50:36.656045+00:00",
-      "scraped_at": "2026-11-30T04:50:36.656046+00:00",
+      "posted": "2026-11-30T17:37:58.459470+00:00",
+      "scraped_at": "2026-11-30T17:37:58.459471+00:00",
       "tags": [
         "Finance"
       ]
@@ -170,8 +170,8 @@
       "source": "Shine",
       "url": "https://www.shine.com/jobs/distributor-sales-executive-guwahati/agrawal-group-of-publications/19989469?jobtype=cr&position_in_results=12",
       "description": "",
-      "posted": "2026-11-30T04:50:36.655949+00:00",
-      "scraped_at": "2026-11-30T04:50:36.655952+00:00",
+      "posted": "2026-11-30T17:37:58.459381+00:00",
+      "scraped_at": "2026-11-30T17:37:58.459382+00:00",
       "tags": [
         "Sales"
       ]
@@ -184,8 +184,8 @@
       "source": "Shine",
       "url": "https://www.shine.com/jobs/customer-service-executive-e-commerce-voice-email-chat-guwahati-west/summitnext-technologies-sdn-bhd/19958846?jobtype=cr&position_in_results=11",
       "description": "",
-      "posted": "2026-11-30T04:50:36.655865+00:00",
-      "scraped_at": "2026-11-30T04:50:36.655867+00:00",
+      "posted": "2026-11-30T17:37:58.459298+00:00",
+      "scraped_at": "2026-11-30T17:37:58.459299+00:00",
       "tags": []
     },
     {
@@ -196,8 +196,8 @@
       "source": "Shine",
       "url": "https://www.shine.com/jobs/sales-managerproject-architectural-hardware-products-guwahati/prime-placement/19967367?jobtype=cr&position_in_results=10",
       "description": "",
-      "posted": "2026-11-30T04:50:36.655774+00:00",
-      "scraped_at": "2026-11-30T04:50:36.655775+00:00",
+      "posted": "2026-11-30T17:37:58.459209+00:00",
+      "scraped_at": "2026-11-30T17:37:58.459210+00:00",
       "tags": [
         "Sales"
       ]
@@ -210,8 +210,8 @@
       "source": "Shine",
       "url": "https://www.shine.com/jobs/crm-customer-acquisition-executive-guwahati/ing-infomix/20054542?jobtype=cr&position_in_results=9",
       "description": "",
-      "posted": "2026-11-30T04:50:36.655692+00:00",
-      "scraped_at": "2026-11-30T04:50:36.655694+00:00",
+      "posted": "2026-11-30T17:37:58.459125+00:00",
+      "scraped_at": "2026-11-30T17:37:58.459127+00:00",
       "tags": []
     },
     {
@@ -222,8 +222,8 @@
       "source": "Shine",
       "url": "https://www.shine.com/jobs/branch-operation-executive-guwahati-india/hns-gold/19920348?jobtype=cr&position_in_results=8",
       "description": "",
-      "posted": "2026-11-30T04:50:36.655395+00:00",
-      "scraped_at": "2026-11-30T04:50:36.655397+00:00",
+      "posted": "2026-11-30T17:37:58.458817+00:00",
+      "scraped_at": "2026-11-30T17:37:58.458818+00:00",
       "tags": []
     },
     {
@@ -234,8 +234,8 @@
       "source": "Shine",
       "url": "https://www.shine.com/jobs/brand-communications-social-media-executive-guwahati-india/northeast-auto-creations/19882503?jobtype=cr&position_in_results=7",
       "description": "",
-      "posted": "2026-11-30T04:50:36.655308+00:00",
-      "scraped_at": "2026-11-30T04:50:36.655309+00:00",
+      "posted": "2026-11-30T17:37:58.458730+00:00",
+      "scraped_at": "2026-11-30T17:37:58.458732+00:00",
       "tags": []
     },
     {
@@ -246,8 +246,8 @@
       "source": "Shine",
       "url": "https://www.shine.com/jobs/accountant-accounts-executive-guwahati-india/jain-petroleum-consultancy/19902014?jobtype=cr&position_in_results=6",
       "description": "",
-      "posted": "2026-11-30T04:50:36.655212+00:00",
-      "scraped_at": "2026-11-30T04:50:36.655214+00:00",
+      "posted": "2026-11-30T17:37:58.458640+00:00",
+      "scraped_at": "2026-11-30T17:37:58.458642+00:00",
       "tags": [
         "Finance"
       ]
@@ -260,8 +260,8 @@
       "source": "Shine",
       "url": "https://www.shine.com/jobs/zonal-leader-guwahati/lenskart/19909377?jobtype=cr&position_in_results=5",
       "description": "",
-      "posted": "2026-11-30T04:50:36.655101+00:00",
-      "scraped_at": "2026-11-30T04:50:36.655103+00:00",
+      "posted": "2026-11-30T17:37:58.458536+00:00",
+      "scraped_at": "2026-11-30T17:37:58.458542+00:00",
       "tags": []
     },
     {
@@ -272,8 +272,8 @@
       "source": "Shine",
       "url": "https://www.shine.com/jobs/job-title-network-engineer-on-site-support-guwahati/grovyn/19687020?jobtype=cr&position_in_results=4",
       "description": "",
-      "posted": "2026-11-30T04:50:36.655010+00:00",
-      "scraped_at": "2026-11-30T04:50:36.655012+00:00",
+      "posted": "2026-11-30T17:37:58.457806+00:00",
+      "scraped_at": "2026-11-30T17:37:58.457807+00:00",
       "tags": [
         "IT/Tech"
       ]
@@ -286,8 +286,8 @@
       "source": "Shine",
       "url": "https://www.shine.com/jobs/hvac-construction-professional-guwahati/blue-star/20026552?jobtype=cr&position_in_results=3",
       "description": "",
-      "posted": "2026-11-30T04:50:36.654920+00:00",
-      "scraped_at": "2026-11-30T04:50:36.654921+00:00",
+      "posted": "2026-11-30T17:37:58.457711+00:00",
+      "scraped_at": "2026-11-30T17:37:58.457713+00:00",
       "tags": []
     },
     {
@@ -298,8 +298,8 @@
       "source": "Shine",
       "url": "https://www.shine.com/jobs/driver-north-guwahati/uber/20042327?jobtype=cr&position_in_results=2",
       "description": "",
-      "posted": "2026-11-30T04:50:36.654822+00:00",
-      "scraped_at": "2026-11-30T04:50:36.654823+00:00",
+      "posted": "2026-11-30T17:37:58.457617+00:00",
+      "scraped_at": "2026-11-30T17:37:58.457619+00:00",
       "tags": []
     },
     {
@@ -310,9 +310,35 @@
       "source": "Shine",
       "url": "https://www.shine.com/jobs/graphic-content-designer-guwahati-india/area27-private/20020153?jobtype=cr&position_in_results=1",
       "description": "",
-      "posted": "2026-11-30T04:50:36.654699+00:00",
-      "scraped_at": "2026-11-30T04:50:36.654712+00:00",
+      "posted": "2026-11-30T17:37:58.457500+00:00",
+      "scraped_at": "2026-11-30T17:37:58.457513+00:00",
       "tags": []
+    },
+    {
+      "id": "65cb540fd9",
+      "title": "ABM - Agency TIED - Barpeta",
+      "company": "Aditya Birla Health Insurance Company Limited",
+      "location": "Assam, India",
+      "source": "LinkedIn",
+      "url": "https://in.linkedin.com/jobs/view/abm-agency-tied-barpeta-at-aditya-birla-health-insurance-company-limited-4463358566",
+      "description": "",
+      "posted": "2026-11-30T17:37:52.099741+00:00",
+      "scraped_at": "2026-11-30T17:37:52.099742+00:00",
+      "tags": []
+    },
+    {
+      "id": "3899c1ff4b",
+      "title": "Senior Cloud Infrastructure Engineer (DNS, NTP, LDAP, Linux)",
+      "company": "Miratech",
+      "location": "Assam, India",
+      "source": "LinkedIn",
+      "url": "https://in.linkedin.com/jobs/view/senior-cloud-infrastructure-engineer-dns-ntp-ldap-linux-at-miratech-4493846341",
+      "description": "",
+      "posted": "2026-11-30T17:37:52.099630+00:00",
+      "scraped_at": "2026-11-30T17:37:52.099632+00:00",
+      "tags": [
+        "IT/Tech"
+      ]
     },
     {
       "id": "a81ea8eb07",
@@ -322,8 +348,8 @@
       "source": "LinkedIn",
       "url": "https://in.linkedin.com/jobs/view/commercial-officer-at-sinclus-4493869784",
       "description": "",
-      "posted": "2026-11-30T04:50:31.880639+00:00",
-      "scraped_at": "2026-11-30T04:50:31.880640+00:00",
+      "posted": "2026-11-30T17:37:52.099526+00:00",
+      "scraped_at": "2026-11-30T17:37:52.099527+00:00",
       "tags": []
     },
     {
@@ -334,20 +360,8 @@
       "source": "LinkedIn",
       "url": "https://in.linkedin.com/jobs/view/senior-executive-at-sun-pharma-4493832855",
       "description": "",
-      "posted": "2026-11-30T04:50:31.880536+00:00",
-      "scraped_at": "2026-11-30T04:50:31.880538+00:00",
-      "tags": []
-    },
-    {
-      "id": "9cf2186c6c",
-      "title": "Design Coordinator",
-      "company": "Adani Airport Holdings Ltd",
-      "location": "Guwahati, Assam, India",
-      "source": "LinkedIn",
-      "url": "https://in.linkedin.com/jobs/view/design-coordinator-at-adani-airport-holdings-ltd-4486959184",
-      "description": "",
-      "posted": "2026-11-30T04:50:31.880432+00:00",
-      "scraped_at": "2026-11-30T04:50:31.880433+00:00",
+      "posted": "2026-11-30T17:37:52.099421+00:00",
+      "scraped_at": "2026-11-30T17:37:52.099422+00:00",
       "tags": []
     },
     {
@@ -358,8 +372,20 @@
       "source": "LinkedIn",
       "url": "https://in.linkedin.com/jobs/view/territory-manager-at-t-m-services-consulting-pvt-ltd-4492668951",
       "description": "",
-      "posted": "2026-11-30T04:50:31.880322+00:00",
-      "scraped_at": "2026-11-30T04:50:31.880323+00:00",
+      "posted": "2026-11-30T17:37:52.099317+00:00",
+      "scraped_at": "2026-11-30T17:37:52.099318+00:00",
+      "tags": []
+    },
+    {
+      "id": "51cb6541a4",
+      "title": "Director – Brahmaputra Programme",
+      "company": "WWF-India",
+      "location": "Tezpur, Assam, India",
+      "source": "LinkedIn",
+      "url": "https://in.linkedin.com/jobs/view/director-%E2%80%93-brahmaputra-programme-at-wwf-india-4449473417",
+      "description": "",
+      "posted": "2026-11-30T17:37:52.099210+00:00",
+      "scraped_at": "2026-11-30T17:37:52.099211+00:00",
       "tags": []
     },
     {
@@ -370,23 +396,11 @@
       "source": "LinkedIn",
       "url": "https://in.linkedin.com/jobs/view/sales-manager-two-wheeler-loans-at-skilllabs-4494370530",
       "description": "",
-      "posted": "2026-11-30T04:50:31.880216+00:00",
-      "scraped_at": "2026-11-30T04:50:31.880217+00:00",
+      "posted": "2026-11-30T17:37:52.099099+00:00",
+      "scraped_at": "2026-11-30T17:37:52.099101+00:00",
       "tags": [
         "Sales"
       ]
-    },
-    {
-      "id": "a95b9d92e9",
-      "title": "30000181 || ABM|| Corvette || Jorhat",
-      "company": "USV PRIVATE LIMITED",
-      "location": "Assam, India",
-      "source": "LinkedIn",
-      "url": "https://in.linkedin.com/jobs/view/30000181-abm-corvette-jorhat-at-usv-private-limited-4494213489",
-      "description": "",
-      "posted": "2026-11-30T04:50:31.880101+00:00",
-      "scraped_at": "2026-11-30T04:50:31.880103+00:00",
-      "tags": []
     },
     {
       "id": "58a3d9d253",
@@ -396,8 +410,20 @@
       "source": "LinkedIn",
       "url": "https://in.linkedin.com/jobs/view/manager-production-planner-at-sun-pharma-4485825372",
       "description": "",
-      "posted": "2026-11-30T04:50:31.879996+00:00",
-      "scraped_at": "2026-11-30T04:50:31.879997+00:00",
+      "posted": "2026-11-30T17:37:52.098978+00:00",
+      "scraped_at": "2026-11-30T17:37:52.098979+00:00",
+      "tags": []
+    },
+    {
+      "id": "47205d0b4c",
+      "title": "Executive - ARFF",
+      "company": "Adani Airport Holdings Ltd",
+      "location": "Guwahati, Assam, India",
+      "source": "LinkedIn",
+      "url": "https://in.linkedin.com/jobs/view/executive-arff-at-adani-airport-holdings-ltd-4495903445",
+      "description": "",
+      "posted": "2026-11-30T17:37:52.098755+00:00",
+      "scraped_at": "2026-11-30T17:37:52.098757+00:00",
       "tags": []
     },
     {
@@ -408,8 +434,8 @@
       "source": "LinkedIn",
       "url": "https://in.linkedin.com/jobs/view/state-head-at-refyne-india-4493008456",
       "description": "",
-      "posted": "2026-11-30T04:50:31.879737+00:00",
-      "scraped_at": "2026-11-30T04:50:31.879738+00:00",
+      "posted": "2026-11-30T17:37:52.098646+00:00",
+      "scraped_at": "2026-11-30T17:37:52.098647+00:00",
       "tags": []
     },
     {
@@ -420,8 +446,8 @@
       "source": "LinkedIn",
       "url": "https://in.linkedin.com/jobs/view/architect-at-aura-nirman-4493841531",
       "description": "",
-      "posted": "2026-11-30T04:50:31.879632+00:00",
-      "scraped_at": "2026-11-30T04:50:31.879634+00:00",
+      "posted": "2026-11-30T17:37:52.098496+00:00",
+      "scraped_at": "2026-11-30T17:37:52.098497+00:00",
       "tags": []
     },
     {
@@ -432,8 +458,8 @@
       "source": "LinkedIn",
       "url": "https://in.linkedin.com/jobs/view/area-head-of-assam-at-d-h-s%C3%A9cheron-electrodes-pvt-ltd-4495008848",
       "description": "",
-      "posted": "2026-11-30T04:50:31.879528+00:00",
-      "scraped_at": "2026-11-30T04:50:31.879529+00:00",
+      "posted": "2026-11-30T17:37:52.098383+00:00",
+      "scraped_at": "2026-11-30T17:37:52.098385+00:00",
       "tags": []
     },
     {
@@ -444,8 +470,8 @@
       "source": "LinkedIn",
       "url": "https://in.linkedin.com/jobs/view/lead-poisoning-surveillance-coordinator-assam-at-vital-strategies-4480150045",
       "description": "",
-      "posted": "2026-11-30T04:50:31.879414+00:00",
-      "scraped_at": "2026-11-30T04:50:31.879415+00:00",
+      "posted": "2026-11-30T17:37:52.098253+00:00",
+      "scraped_at": "2026-11-30T17:37:52.098255+00:00",
       "tags": []
     },
     {
@@ -456,8 +482,8 @@
       "source": "LinkedIn",
       "url": "https://in.linkedin.com/jobs/view/state-program-manager-livelihoods-assam-at-ground-zero-4492656029",
       "description": "",
-      "posted": "2026-11-30T04:50:31.879310+00:00",
-      "scraped_at": "2026-11-30T04:50:31.879312+00:00",
+      "posted": "2026-11-30T17:37:52.098149+00:00",
+      "scraped_at": "2026-11-30T17:37:52.098150+00:00",
       "tags": []
     },
     {
@@ -468,23 +494,11 @@
       "source": "LinkedIn",
       "url": "https://in.linkedin.com/jobs/view/senior-sales-manager-life-insurance-field-sales-insurance-sales-at-placement-services-4494799057",
       "description": "",
-      "posted": "2026-11-30T04:50:31.879195+00:00",
-      "scraped_at": "2026-11-30T04:50:31.879196+00:00",
+      "posted": "2026-11-30T17:37:52.098035+00:00",
+      "scraped_at": "2026-11-30T17:37:52.098039+00:00",
       "tags": [
         "Sales"
       ]
-    },
-    {
-      "id": "24691a134c",
-      "title": "Associate Manager - Fire & Safety",
-      "company": "Adani Power",
-      "location": "Dhubri, Assam, India",
-      "source": "LinkedIn",
-      "url": "https://in.linkedin.com/jobs/view/associate-manager-fire-safety-at-adani-power-4493647288",
-      "description": "",
-      "posted": "2026-11-30T04:50:31.879088+00:00",
-      "scraped_at": "2026-11-30T04:50:31.879090+00:00",
-      "tags": []
     },
     {
       "id": "3ff5294200",
@@ -494,20 +508,8 @@
       "source": "LinkedIn",
       "url": "https://in.linkedin.com/jobs/view/senior-officer-arff-at-adani-airport-holdings-ltd-4425099053",
       "description": "",
-      "posted": "2026-11-30T04:50:31.878977+00:00",
-      "scraped_at": "2026-11-30T04:50:31.878978+00:00",
-      "tags": []
-    },
-    {
-      "id": "5191f4751f",
-      "title": "Manager - Fire & Safety",
-      "company": "Adani Power",
-      "location": "Dhubri, Assam, India",
-      "source": "LinkedIn",
-      "url": "https://in.linkedin.com/jobs/view/manager-fire-safety-at-adani-power-4493656137",
-      "description": "",
-      "posted": "2026-11-30T04:50:31.878871+00:00",
-      "scraped_at": "2026-11-30T04:50:31.878872+00:00",
+      "posted": "2026-11-30T17:37:52.097914+00:00",
+      "scraped_at": "2026-11-30T17:37:52.097915+00:00",
       "tags": []
     },
     {
@@ -518,8 +520,8 @@
       "source": "LinkedIn",
       "url": "https://in.linkedin.com/jobs/view/instrumentation-engineer-at-sinclus-4493409165",
       "description": "",
-      "posted": "2026-11-30T04:50:31.878761+00:00",
-      "scraped_at": "2026-11-30T04:50:31.878763+00:00",
+      "posted": "2026-11-30T17:37:52.097804+00:00",
+      "scraped_at": "2026-11-30T17:37:52.097806+00:00",
       "tags": [
         "IT/Tech"
       ]
@@ -532,8 +534,8 @@
       "source": "LinkedIn",
       "url": "https://in.linkedin.com/jobs/view/senior-genesys-routing-developer-with-amazon-connect-at-miratech-4493853051",
       "description": "",
-      "posted": "2026-11-30T04:50:31.878648+00:00",
-      "scraped_at": "2026-11-30T04:50:31.878650+00:00",
+      "posted": "2026-11-30T17:37:52.097691+00:00",
+      "scraped_at": "2026-11-30T17:37:52.097693+00:00",
       "tags": [
         "IT/Tech"
       ]
@@ -546,48 +548,8 @@
       "source": "LinkedIn",
       "url": "https://in.linkedin.com/jobs/view/sales-manager-life-insurance-field-sales-broking-direct-marketing-at-placement-services-4495008217",
       "description": "",
-      "posted": "2026-11-30T04:50:31.878518+00:00",
-      "scraped_at": "2026-11-30T04:50:31.878532+00:00",
-      "tags": [
-        "Sales"
-      ]
-    },
-    {
-      "id": "d565de2025",
-      "title": "BUSINESS DEVELOPMENT EXECUTIVE (  Guwahati)",
-      "company": "Jerai Fitness Limited",
-      "location": "Guwahati, Assam, India",
-      "source": "LinkedIn",
-      "url": "https://in.linkedin.com/jobs/view/business-development-executive-guwahati-at-jerai-fitness-limited-4493872389",
-      "description": "",
-      "posted": "2026-11-30T04:50:29.156794+00:00",
-      "scraped_at": "2026-11-30T04:50:29.156795+00:00",
-      "tags": [
-        "Sales"
-      ]
-    },
-    {
-      "id": "950fc33319",
-      "title": "CFT In-Charge",
-      "company": "Adani Airport Holdings Ltd",
-      "location": "Guwahati, Assam, India",
-      "source": "LinkedIn",
-      "url": "https://in.linkedin.com/jobs/view/cft-in-charge-at-adani-airport-holdings-ltd-4479665651",
-      "description": "",
-      "posted": "2026-11-30T04:50:29.156574+00:00",
-      "scraped_at": "2026-11-30T04:50:29.156575+00:00",
-      "tags": []
-    },
-    {
-      "id": "677b910e97",
-      "title": "Travel Sales Executive",
-      "company": "Say Rooms and Homes",
-      "location": "Guwahati, Assam, India",
-      "source": "LinkedIn",
-      "url": "https://in.linkedin.com/jobs/view/travel-sales-executive-at-say-rooms-and-homes-4494200303",
-      "description": "",
-      "posted": "2026-11-30T04:50:29.156462+00:00",
-      "scraped_at": "2026-11-30T04:50:29.156463+00:00",
+      "posted": "2026-11-30T17:37:52.097553+00:00",
+      "scraped_at": "2026-11-30T17:37:52.097569+00:00",
       "tags": [
         "Sales"
       ]
@@ -600,8 +562,8 @@
       "source": "LinkedIn",
       "url": "https://in.linkedin.com/jobs/view/sql-database-administrator-at-jio-4494310677",
       "description": "",
-      "posted": "2026-11-30T04:50:29.156349+00:00",
-      "scraped_at": "2026-11-30T04:50:29.156351+00:00",
+      "posted": "2026-11-30T17:37:49.211490+00:00",
+      "scraped_at": "2026-11-30T17:37:49.211491+00:00",
       "tags": [
         "IT/Tech"
       ]
@@ -614,8 +576,8 @@
       "source": "LinkedIn",
       "url": "https://in.linkedin.com/jobs/view/hiring-for-airport-ground-staff-executive-freshers-at-millennium-global-services-4494122789",
       "description": "",
-      "posted": "2026-11-30T04:50:29.156234+00:00",
-      "scraped_at": "2026-11-30T04:50:29.156236+00:00",
+      "posted": "2026-11-30T17:37:49.211383+00:00",
+      "scraped_at": "2026-11-30T17:37:49.211384+00:00",
       "tags": [
         "Fresher"
       ]
@@ -628,8 +590,8 @@
       "source": "LinkedIn",
       "url": "https://in.linkedin.com/jobs/view/sales-executive-at-sani-steels-pvt-ltd-4493095560",
       "description": "",
-      "posted": "2026-11-30T04:50:29.156112+00:00",
-      "scraped_at": "2026-11-30T04:50:29.156114+00:00",
+      "posted": "2026-11-30T17:37:49.211274+00:00",
+      "scraped_at": "2026-11-30T17:37:49.211275+00:00",
       "tags": [
         "Sales"
       ]
@@ -642,8 +604,8 @@
       "source": "LinkedIn",
       "url": "https://in.linkedin.com/jobs/view/business-analyst-%E2%80%93-us-healthcare-at-programmers-ai-4495258622",
       "description": "",
-      "posted": "2026-11-30T04:50:29.155995+00:00",
-      "scraped_at": "2026-11-30T04:50:29.155997+00:00",
+      "posted": "2026-11-30T17:37:49.211165+00:00",
+      "scraped_at": "2026-11-30T17:37:49.211167+00:00",
       "tags": []
     },
     {
@@ -654,8 +616,20 @@
       "source": "LinkedIn",
       "url": "https://in.linkedin.com/jobs/view/category-manager-at-urban-company-4493083584",
       "description": "",
-      "posted": "2026-11-30T04:50:29.155875+00:00",
-      "scraped_at": "2026-11-30T04:50:29.155878+00:00",
+      "posted": "2026-11-30T17:37:49.211051+00:00",
+      "scraped_at": "2026-11-30T17:37:49.211053+00:00",
+      "tags": []
+    },
+    {
+      "id": "63c036f217",
+      "title": "Housekeeping_ Housekeeping Associate",
+      "company": "Radisson Hotel Group",
+      "location": "Guwahati, Assam, India",
+      "source": "LinkedIn",
+      "url": "https://in.linkedin.com/jobs/view/housekeeping-housekeeping-associate-at-radisson-hotel-group-4496312486",
+      "description": "",
+      "posted": "2026-11-30T17:37:49.210929+00:00",
+      "scraped_at": "2026-11-30T17:37:49.210930+00:00",
       "tags": []
     },
     {
@@ -666,8 +640,8 @@
       "source": "LinkedIn",
       "url": "https://in.linkedin.com/jobs/view/field-operations-specialist-at-urban-company-4493093759",
       "description": "",
-      "posted": "2026-11-30T04:50:29.155759+00:00",
-      "scraped_at": "2026-11-30T04:50:29.155761+00:00",
+      "posted": "2026-11-30T17:37:49.210823+00:00",
+      "scraped_at": "2026-11-30T17:37:49.210825+00:00",
       "tags": []
     },
     {
@@ -678,20 +652,20 @@
       "source": "LinkedIn",
       "url": "https://in.linkedin.com/jobs/view/operation-lead-1-4-years-interior-projects-interior-execution-at-livspace-4495024227",
       "description": "",
-      "posted": "2026-11-30T04:50:29.155644+00:00",
-      "scraped_at": "2026-11-30T04:50:29.155646+00:00",
+      "posted": "2026-11-30T17:37:49.210718+00:00",
+      "scraped_at": "2026-11-30T17:37:49.210719+00:00",
       "tags": []
     },
     {
-      "id": "50fc38c1f3",
-      "title": "Store Incharge - Techno Commercial",
+      "id": "c9ade64dca",
+      "title": "Executive Assistant to CAO",
       "company": "Adani Airport Holdings Ltd",
       "location": "Guwahati, Assam, India",
       "source": "LinkedIn",
-      "url": "https://in.linkedin.com/jobs/view/store-incharge-techno-commercial-at-adani-airport-holdings-ltd-4486047494",
+      "url": "https://in.linkedin.com/jobs/view/executive-assistant-to-cao-at-adani-airport-holdings-ltd-4495909286",
       "description": "",
-      "posted": "2026-11-30T04:50:29.155522+00:00",
-      "scraped_at": "2026-11-30T04:50:29.155524+00:00",
+      "posted": "2026-11-30T17:37:49.210610+00:00",
+      "scraped_at": "2026-11-30T17:37:49.210611+00:00",
       "tags": []
     },
     {
@@ -702,11 +676,23 @@
       "source": "LinkedIn",
       "url": "https://in.linkedin.com/jobs/view/telesales-executive-at-culinario-edge-private-limited-4493895454",
       "description": "",
-      "posted": "2026-11-30T04:50:29.155404+00:00",
-      "scraped_at": "2026-11-30T04:50:29.155406+00:00",
+      "posted": "2026-11-30T17:37:49.210499+00:00",
+      "scraped_at": "2026-11-30T17:37:49.210500+00:00",
       "tags": [
         "Sales"
       ]
+    },
+    {
+      "id": "f6d2dbe828",
+      "title": "Commis III",
+      "company": "Hilton",
+      "location": "Guwahati, Assam, India",
+      "source": "LinkedIn",
+      "url": "https://in.linkedin.com/jobs/view/commis-iii-at-hilton-4496336483",
+      "description": "",
+      "posted": "2026-11-30T17:37:49.210388+00:00",
+      "scraped_at": "2026-11-30T17:37:49.210390+00:00",
+      "tags": []
     },
     {
       "id": "8b71d0e8b9",
@@ -716,8 +702,8 @@
       "source": "LinkedIn",
       "url": "https://in.linkedin.com/jobs/view/gynaecologist-anaesthesiologist-at-medico-hub-4495047197",
       "description": "",
-      "posted": "2026-11-30T04:50:29.155283+00:00",
-      "scraped_at": "2026-11-30T04:50:29.155285+00:00",
+      "posted": "2026-11-30T17:37:49.210264+00:00",
+      "scraped_at": "2026-11-30T17:37:49.210266+00:00",
       "tags": []
     },
     {
@@ -728,8 +714,8 @@
       "source": "LinkedIn",
       "url": "https://in.linkedin.com/jobs/view/openstack-admin-l2-at-jio-4494329169",
       "description": "",
-      "posted": "2026-11-30T04:50:29.155153+00:00",
-      "scraped_at": "2026-11-30T04:50:29.155154+00:00",
+      "posted": "2026-11-30T17:37:49.210153+00:00",
+      "scraped_at": "2026-11-30T17:37:49.210155+00:00",
       "tags": []
     },
     {
@@ -740,8 +726,8 @@
       "source": "LinkedIn",
       "url": "https://in.linkedin.com/jobs/view/information-technology-executive-at-sachika-hotels-guwahati-4494215119",
       "description": "",
-      "posted": "2026-11-30T04:50:29.155036+00:00",
-      "scraped_at": "2026-11-30T04:50:29.155038+00:00",
+      "posted": "2026-11-30T17:37:49.210030+00:00",
+      "scraped_at": "2026-11-30T17:37:49.210033+00:00",
       "tags": []
     },
     {
@@ -752,8 +738,8 @@
       "source": "LinkedIn",
       "url": "https://in.linkedin.com/jobs/view/territory-manager-wound-tissue-repair-guwahati-at-coloplast-4486976952",
       "description": "",
-      "posted": "2026-11-30T04:50:29.154920+00:00",
-      "scraped_at": "2026-11-30T04:50:29.154922+00:00",
+      "posted": "2026-11-30T17:37:49.209905+00:00",
+      "scraped_at": "2026-11-30T17:37:49.209906+00:00",
       "tags": []
     },
     {
@@ -764,8 +750,32 @@
       "source": "LinkedIn",
       "url": "https://in.linkedin.com/jobs/view/motion-graphics-designer-at-jump-up-high-4493860992",
       "description": "",
-      "posted": "2026-11-30T04:50:29.154801+00:00",
-      "scraped_at": "2026-11-30T04:50:29.154803+00:00",
+      "posted": "2026-11-30T17:37:49.209797+00:00",
+      "scraped_at": "2026-11-30T17:37:49.209798+00:00",
+      "tags": []
+    },
+    {
+      "id": "ce93bbf86c",
+      "title": "Junior Officer – Guest Relations",
+      "company": "Adani Airport Holdings Ltd",
+      "location": "Guwahati, Assam, India",
+      "source": "LinkedIn",
+      "url": "https://in.linkedin.com/jobs/view/junior-officer-%E2%80%93-guest-relations-at-adani-airport-holdings-ltd-4495932751",
+      "description": "",
+      "posted": "2026-11-30T17:37:49.209687+00:00",
+      "scraped_at": "2026-11-30T17:37:49.209689+00:00",
+      "tags": []
+    },
+    {
+      "id": "cca9c3bbc3",
+      "title": "Security Executive",
+      "company": "Hilton",
+      "location": "Guwahati, Assam, India",
+      "source": "LinkedIn",
+      "url": "https://in.linkedin.com/jobs/view/security-executive-at-hilton-4496330891",
+      "description": "",
+      "posted": "2026-11-30T17:37:49.209573+00:00",
+      "scraped_at": "2026-11-30T17:37:49.209575+00:00",
       "tags": []
     },
     {
@@ -776,8 +786,8 @@
       "source": "LinkedIn",
       "url": "https://in.linkedin.com/jobs/view/executive-assistant-at-radisson-hotel-group-4495580245",
       "description": "",
-      "posted": "2026-11-30T04:50:29.154673+00:00",
-      "scraped_at": "2026-11-30T04:50:29.154675+00:00",
+      "posted": "2026-11-30T17:37:49.209453+00:00",
+      "scraped_at": "2026-11-30T17:37:49.209455+00:00",
       "tags": []
     },
     {
@@ -788,18 +798,18 @@
       "source": "LinkedIn",
       "url": "https://in.linkedin.com/jobs/view/sales-representative-at-jereh-group-4493977593",
       "description": "",
-      "posted": "2026-11-30T04:50:29.154484+00:00",
-      "scraped_at": "2026-11-30T04:50:29.154498+00:00",
+      "posted": "2026-11-30T17:37:49.209287+00:00",
+      "scraped_at": "2026-11-30T17:37:49.209295+00:00",
       "tags": [
         "Sales"
       ]
     }
   ],
-  "last_updated": "2026-11-30T04:50:56.378291+00:00",
-  "total": 62,
+  "last_updated": "2026-11-30T17:38:18.966247+00:00",
+  "total": 63,
   "sources": [
-    "Shine",
     "LinkedIn",
+    "Shine",
     "Internshala"
   ]
 }
